@@ -1,0 +1,218 @@
+🐍 Ruta Completa de Python — De 0 a Profesional
+🟢 FASE 1 — Fundamentos Sólidos (1–2 meses)
+Qué aprender
+Variables
+
+Tipos de datos
+
+Condicionales (if, else)
+
+Bucles (for, while)
+
+Funciones
+
+Listas
+
+Diccionarios
+
+Tuplas
+
+Manejo de errores (try, except)
+
+Entrada y salida de datos
+
+Leer y escribir archivos
+
+Herramientas
+VS Code
+
+Terminal / consola
+
+Git y GitHub
+
+Proyectos obligatorios
+Calculadora completa
+
+Juego de adivinar número
+
+Agenda de contactos en consola
+
+Programa que lea archivos y organice datos
+
+Objetivo de la fase
+Crear programas sin copiar código
+
+Entender errores y saber buscarlos
+
+🟡 FASE 2 — Programación Intermedia (2 meses)
+Qué aprender
+Programación orientada a objetos (POO)
+
+Módulos y paquetes
+
+Librerías externas
+
+Entornos virtuales
+
+Testing básico
+
+Manejo avanzado de archivos
+
+Introducción a APIs
+
+Proyectos obligatorios
+Sistema de inventario
+
+Bot que consuma una API
+
+Aplicación gestor de tareas
+
+Automatizar una tarea real de tu vida
+
+Objetivo de la fase
+Saber dividir programas grandes
+
+Tener código organizado
+
+🔵 FASE 3 — Especialización (3–5 meses)
+Ruta 1: Análisis de Datos
+Qué aprender:
+
+NumPy
+
+Pandas
+
+Matplotlib
+
+Seaborn
+
+Excel con Python
+
+SQL
+
+Estadística básica
+
+Limpieza y visualización de datos
+
+Proyectos:
+
+Análisis de datos de redes sociales
+
+Dashboard de ventas
+
+Análisis de datasets reales
+
+Automatización de reportes
+
+Posibles trabajos:
+
+Data Analyst
+
+Business Analyst
+
+Reporting Analyst
+
+Ruta 2: Desarrollo Web Backend
+Qué aprender:
+
+Flask o Django
+
+Bases de datos
+
+APIs REST
+
+Autenticación
+
+Deploy de proyectos
+
+Proyectos:
+
+Sistema de login completo
+
+API REST
+
+Página web conectada a base de datos
+
+Posibles trabajos:
+
+Backend Developer
+
+Full Stack Developer
+
+Ruta 3: Automatización y Bots
+Qué aprender:
+
+Selenium
+
+Web scraping
+
+Automatización de tareas
+
+Bots para redes sociales
+
+Posibles trabajos:
+
+Automatizador de procesos
+
+Desarrollo de bots
+
+Soporte tecnológico
+
+🔴 FASE 4 — Nivel Profesional (2–4 meses)
+Qué aprender
+Estructura profesional de proyectos
+
+Testing avanzado
+
+Buenas prácticas de programación
+
+Optimización de código
+
+Docker (opcional)
+
+Linux básico
+
+Proyecto final obligatorio
+Sistema completo de análisis de datos
+
+Aplicación web completa
+
+Software de automatización funcional
+
+Objetivo de la fase
+Tener portafolio profesional
+
+Prepararse para entrevistas laborales
+
+📅 Plan de estudio recomendado
+5 días a la semana
+
+2 horas diarias mínimo
+
+Distribución del tiempo:
+
+40% teoría
+
+60% práctica
+
+⏳ Tiempo estimado total
+8 a 12 meses para nivel laboral junior
+
+📚 Recursos recomendados
+Gratis:
+
+Documentación oficial de Python
+
+FreeCodeCamp
+
+W3Schools
+
+YouTube educativo
+
+Pagos:
+
+Udemy
+
+Platzi
+
+Coursera

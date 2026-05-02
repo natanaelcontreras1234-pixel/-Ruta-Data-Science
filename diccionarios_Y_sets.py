@@ -1,0 +1,1 @@
+#Los diccionarios en Python son estructuras de datos que almacenan pares ordenados de clave-valor (key:value)

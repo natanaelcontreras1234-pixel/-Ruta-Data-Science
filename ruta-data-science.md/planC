@@ -1,0 +1,80 @@
+# 🐍 Ruta Data Science — Natanael
+
+## 🟢 FASE 1 — BASE (COMPLETADA)
+- Python básico
+- Listas
+- Diccionarios
+- JSON
+- CRUD
+
+---
+
+## 🟡 FASE 2 — ENTRADA A DATA
+
+### 🔹 Módulo 1 — Pensamiento con datos
+- Trabajar con listas de diccionarios
+- Filtrar datos
+- Calcular:
+  - promedio
+  - máximo
+  - mínimo
+
+📌 Proyecto:
+- Sistema que analice edades de usuarios
+
+---
+
+### 🔹 Módulo 2 — Archivos CSV
+- Leer archivos CSV
+- Procesar datos
+- Convertir datos en listas/diccionarios
+
+📌 Proyecto:
+- Analizar archivo de datos (ventas o usuarios)
+
+---
+
+### 🔹 Módulo 3 — Pandas (IMPORTANTE)
+- DataFrames
+- Leer CSV con pandas
+- Filtrar datos
+- Agrupar (groupby)
+
+📌 Proyecto:
+- Análisis de dataset real
+
+---
+
+### 🔹 Módulo 4 — Visualización
+- Gráficas básicas
+- Comparaciones
+- Tendencias
+
+📌 Proyecto:
+- Mostrar datos con gráficos
+
+---
+
+## 🔵 FASE 3 — NIVEL ANALISTA
+
+### 🔹 SQL
+- SELECT
+- WHERE
+- GROUP BY
+- JOIN
+
+---
+
+### 🔹 Estadística básica
+- Promedio
+- Mediana
+- Correlación
+
+---
+
+## 🔴 FASE 4 — PORTAFOLIO
+
+📌 Proyectos:
+- Análisis de ventas
+- Análisis de redes sociales
+- Dashboard de datos
